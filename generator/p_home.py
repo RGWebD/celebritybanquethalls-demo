@@ -34,7 +34,7 @@ def home():
 <section class="sec lineup"><div class="wrap">{sec_h('The lineup','One hall. Every kind of celebration.','Custom decor tailored to your colors and vision, for the day you’ve been dreaming about.')}
 <div class="tickets">{evs}</div></div></section>
 <section class="sec dark credits-sec"><div class="wrap credits-grid">
-<div class="credits-tx">{sec_h('The credits','A full crew with every package.','All packages come with the same five-star cast behind the scenes, so the only thing you have to do is walk in.')}
+<div class="credits-tx">{sec_h('The credits','A full crew with every package.','All packages come with the same cast behind the scenes, so the only thing you have to do is walk in.')}
 <div class="ctas">{plan_btn('tk','See the packages').replace('contact.html#planner','packages.html')}</div></div>
 <div class="credits" data-credits><p class="cr-title">Starring</p><p class="cr-star">You <span>&amp;</span> your guests</p><p class="cr-with">with</p><ol class="cr-list">{crew}</ol><p class="cr-end">At {NAME}</p></div>
 </div></section>
