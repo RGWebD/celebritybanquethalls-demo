@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Design preview: every page carries noindex.
+Sitemap: https://rgwebd.github.io/celebritybanquethalls-demo/sitemap.xml

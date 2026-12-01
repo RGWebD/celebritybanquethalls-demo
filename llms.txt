@@ -1,0 +1,27 @@
+# Celebrity Events & Banquet Hall
+> Wedding and event banquet hall in Jacksonville, Florida. Hosts weddings and receptions, quinceañeras, Sweet 16s, milestone birthdays, baby showers and corporate events for up to 200 guests, with custom decor tailored to each client's colors. Design preview by RGWebD (not the official website).
+
+- Address: 10750 Atlantic Blvd, Suite 8, Jacksonville, FL 32225 (Atlantic Boulevard near I-295, Sandalwood area)
+- Phone: (904) 304-5554 · Text: (904) 610-1069 · Email: events@celebritybanquethalls.com
+- Office hours: Monday–Friday 9 AM–5 PM, Saturday 10 AM–5 PM, Sunday 9 AM–5 PM
+- Google rating: 4.6 from 56 reviews
+- Google Business Profile: https://www.google.com/maps?cid=4135186634357391151
+- Facebook: https://www.facebook.com/celebrityeventsbanquethalls
+- Capacity: up to 200 guests in the main banquet hall
+- Spaces: main banquet hall, ceremony room, bridal room, grand foyer, equipped catering room, bar
+- Parking: more than 100 spots on site · Wheelchair-accessible entrance, parking lot and restroom · Wi-Fi
+- Packages: three packages; every package includes a dedicated Banquet Manager, Decor Team, Bartender, Setup Crew and Cleanup Crew. Pricing guide on request.
+- Open vendor policy: outside caterers and DJs welcome
+- Celebrating events since 2000
+
+## Pages
+- [Home](https://rgwebd.github.io/celebritybanquethalls-demo/)
+- [The Hall: spaces, parking, accessibility](https://rgwebd.github.io/celebritybanquethalls-demo/venue.html)
+- [Events: weddings, quinceañeras, birthdays, baby showers, corporate](https://rgwebd.github.io/celebritybanquethalls-demo/events.html)
+- [Weddings: ceremony and reception](https://rgwebd.github.io/celebritybanquethalls-demo/weddings.html)
+- [Quinceañeras and Sweet 16s](https://rgwebd.github.io/celebritybanquethalls-demo/quinceaneras.html)
+- [Packages and what every package includes](https://rgwebd.github.io/celebritybanquethalls-demo/packages.html)
+- [Photo gallery](https://rgwebd.github.io/celebritybanquethalls-demo/gallery.html)
+- [Google reviews](https://rgwebd.github.io/celebritybanquethalls-demo/reviews.html)
+- [FAQ](https://rgwebd.github.io/celebritybanquethalls-demo/faq.html)
+- [Contact, hours, map and event planner](https://rgwebd.github.io/celebritybanquethalls-demo/contact.html)
