@@ -16,9 +16,9 @@ CAPACITY=200; PARKING='100+'; PACKAGES=3; SINCE=2000
 # Google hours (office / tours). 0=Mon
 HOURS=[('Monday','09:00','17:00'),('Tuesday','09:00','17:00'),('Wednesday','09:00','17:00'),('Thursday','09:00','17:00'),('Friday','09:00','17:00'),('Saturday','10:00','17:00'),('Sunday','09:00','17:00')]
 HOURS_TXT=[('Mon – Fri','9 AM – 5 PM'),('Saturday','10 AM – 5 PM'),('Sunday','9 AM – 5 PM')]
-CREW=[('Banquet Manager','A dedicated Banquet Manager','Your point person from the first walk-through to the last dance.'),
+CREW=[('Banquet Manager','A dedicated Banquet Manager','Your dedicated point person for the event.'),
       ('Decor Team','A creative Decor Team','Custom decor tailored to your colors and your vision.'),
-      ('Bartender','An enthusiastic Bartender','Behind the bar for the whole celebration.'),
+      ('Bartender','An enthusiastic Bartender','Serving your guests at the bar.'),
       ('Setup Crew','A reliable Setup Crew','Tables, linens and the room set before your guests arrive.'),
       ('Cleanup Crew','A thorough Cleanup Crew','When the night ends, the crew takes it from there.')]
 # Event types: from old site ("weddings, quinceaneras, sweet 16 birthday celebrations, baby showers, and corporate events") + reviews (50th birthday, receptions)
